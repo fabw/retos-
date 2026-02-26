@@ -1,0 +1,38 @@
+/* Reset de cálculo: todo mide “como se espera” */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.contenedor {
+    margin-left: auto;
+    margin-right: auto;
+    width: 960px;
+    border: 1px solid black;
+}
+
+header h1 { 
+  text-align: center; 
+}
+
+.contenido {
+    display:flex;
+}
+
+aside {
+    flex: 0 0 260px;
+    padding-right: 16px;
+}
+
+main{
+    flex: 0 0 700px;
+}
+
+.tres-col{
+    display: flex;
+    gap:16px;
+    align-items: flex-start;
+}
+
+.columna {
+    flex: 1 1 0;
+}
